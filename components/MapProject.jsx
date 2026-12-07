@@ -1,5 +1,6 @@
 import { mapProject as p } from '../data/content.js'
 import ReportEmbed from './ReportEmbed.jsx'
+import ImpactSummary from './ImpactSummary.jsx'
 
 export default function MapProject() {
   return (
@@ -14,21 +15,12 @@ export default function MapProject() {
         ))}
       </div>
 
+      <ImpactSummary impact={p.impact} />
+
       <div className="prose">
         {p.intro.map((t, i) => (
           <p key={i}>{t}</p>
         ))}
-      </div>
-
-      <div className="before-after">
-        <div className="panel">
-          <h4>The problem</h4>
-          <p>{p.problem}</p>
-        </div>
-        <div className="panel">
-          <h4>The fix</h4>
-          <p>{p.fix}</p>
-        </div>
       </div>
 
       <ReportEmbed embed={p.embed} />

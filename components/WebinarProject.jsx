@@ -1,5 +1,6 @@
 import { webinarProject as p } from '../data/content.js'
 import ReportEmbed from './ReportEmbed.jsx'
+import ImpactSummary from './ImpactSummary.jsx'
 
 export default function WebinarProject() {
   return (
@@ -13,6 +14,8 @@ export default function WebinarProject() {
           </span>
         ))}
       </div>
+
+      <ImpactSummary impact={p.impact} />
 
       <div className="prose">
         {p.intro.map((t, i) => (
@@ -42,8 +45,6 @@ export default function WebinarProject() {
         <figcaption>{p.image.caption}</figcaption>
       </figure>
 
-      <h3>Why it matters</h3>
-      <p className="prose">{p.why}</p>
     </section>
   )
 }

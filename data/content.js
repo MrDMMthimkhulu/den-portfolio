@@ -29,6 +29,19 @@ export const mapProject = {
   id: 'map',
   eyebrow: 'Solo project · RuDASA client project, 2026',
   title: 'The RuDASA member map',
+  impact: {
+    problem:
+      'The first version of the map put Eastern Cape members in other countries, because people typed their workplace by hand. Member details were years out of date, and the map could not show members without risking their personal information.',
+    solution:
+      'I rebuilt the sign-up form with Province, District and Facility dropdowns (2,844 facilities), added a page where members update their own details, and set up an Apps Script that cleans the data every 15 minutes without touching the live sheet. The map shows facility names and districts only.',
+    value: [
+      'RuDASA can see at a glance where its members work and which areas to visit with a "RuDASA Roadshow" to grow membership.',
+      'Locations are correct from the start, so nobody has to clean the data by hand.',
+      'Members update their own details, which makes a yearly "update your information" campaign possible.',
+      'Members are protected, because only facility names and districts are shown.',
+      'It is the base for RuDASA\'s planned Rural Barometer of Health Services.',
+    ],
+  },
   embed: {
     src: 'https://lookerstudio.google.com/embed/reporting/03a387dc-5b5b-4bf7-ada7-9d952d863615/page/xe1yF',
     link: 'https://datastudio.google.com/reporting/03a387dc-5b5b-4bf7-ada7-9d952d863615/page/xe1yF',
@@ -70,6 +83,20 @@ export const webinarProject = {
   id: 'webinars',
   eyebrow: 'Group project · RuDASA client project, 2026',
   title: 'The webinar analytics dashboard',
+  impact: {
+    problem:
+      'Four years of webinar data sat in separate Zoom exports (registrations, participants and poll answers for every webinar). It was hard to see trends across webinars, and the client wanted an easier way to count CPD points.',
+    solution:
+      'As a group we brought the 32 webinars into one Looker Studio dashboard, with filters for year, topic and province, a table per webinar and a funnel from registration to CPD eligibility.',
+    value: [
+      'One place to answer the client\'s questions across all 32 webinars and 4,817 registrations.',
+      'Shows where people drop off: a 53.06% attendance rate and a 60.21% poll completion rate.',
+      'Shows who the audience is: about 79% doctors, and 10.99% community service doctors, who are RuDASA\'s target group.',
+      'Shows where attendees come from. The Eastern Cape has the most.',
+      'Helps plan future webinars, because the most popular topics are easy to see.',
+      'Staff who are not technical can use it with the filters, with no spreadsheets needed.',
+    ],
+  },
   embed: {
     src: 'https://lookerstudio.google.com/embed/reporting/7def4c9e-f6fc-4da7-94d6-8c0db26e5e49/page/page_12345',
     link: 'https://datastudio.google.com/reporting/7def4c9e-f6fc-4da7-94d6-8c0db26e5e49/page/page_12345',
