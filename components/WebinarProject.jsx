@@ -1,0 +1,46 @@
+import { webinarProject as p } from '../data/content.js'
+
+export default function WebinarProject() {
+  return (
+    <section id={p.id}>
+      <p className="eyebrow">{p.eyebrow}</p>
+      <h2>{p.title}</h2>
+      <div className="meta">
+        {p.tags.map((t) => (
+          <span className="tag" key={t}>
+            {t}
+          </span>
+        ))}
+      </div>
+
+      <div className="prose">
+        {p.intro.map((t, i) => (
+          <p key={i}>{t}</p>
+        ))}
+      </div>
+
+      <div className="nums">
+        {p.numbers.map((n) => (
+          <div key={n.label}>
+            <b>{n.value}</b>
+            <span>{n.label}</span>
+          </div>
+        ))}
+      </div>
+
+      <figure>
+        <img
+          src={p.image.src}
+          alt={p.image.alt}
+          width={p.image.width}
+          height={p.image.height}
+          loading="lazy"
+        />
+        <figcaption>{p.image.caption}</figcaption>
+      </figure>
+
+      <h3>Why it matters</h3>
+      <p className="prose">{p.why}</p>
+    </section>
+  )
+}
