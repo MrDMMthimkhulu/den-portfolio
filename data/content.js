@@ -29,6 +29,12 @@ export const mapProject = {
   id: 'map',
   eyebrow: 'Solo project · RuDASA client project, 2026',
   title: 'The RuDASA member map',
+  embed: {
+    src: 'https://lookerstudio.google.com/embed/reporting/03a387dc-5b5b-4bf7-ada7-9d952d863615/page/xe1yF',
+    link: 'https://datastudio.google.com/reporting/03a387dc-5b5b-4bf7-ada7-9d952d863615/page/xe1yF',
+    title: 'RuDASA member map (Looker Studio)',
+    caption: 'The live member map. It shows facility names and districts only, with no member names. Use the full report link if the map is hard to use on a small screen.',
+  },
   tags: ['Individual work', 'Looker Studio', 'Google Sheets', 'Apps Script'],
   intro: [
     'RuDASA has about 2,000 members working in rural health facilities. They wanted a map showing where members work and what profession they are. The first attempt used the sign-up spreadsheet directly, and members in the Eastern Cape were showing up in other countries.',
@@ -64,6 +70,12 @@ export const webinarProject = {
   id: 'webinars',
   eyebrow: 'Group project · RuDASA client project, 2026',
   title: 'The webinar analytics dashboard',
+  embed: {
+    src: 'https://lookerstudio.google.com/embed/reporting/7def4c9e-f6fc-4da7-94d6-8c0db26e5e49/page/page_12345',
+    link: 'https://datastudio.google.com/reporting/7def4c9e-f6fc-4da7-94d6-8c0db26e5e49/page/page_12345',
+    title: 'RuDASA webinar analytics dashboard (Looker Studio)',
+    caption: 'The live dashboard. Use the filters at the top for year, topic and province.',
+  },
   tags: ['Team of five', 'Looker Studio', 'Zoom exports'],
   intro: [
     'RuDASA runs onboarding webinars for new community service doctors and had four years of Zoom reports sitting in separate files. Every webinar produces three exports (registrations, participants and poll answers), which made questions across all of them slow to answer. I worked on this one with the rest of the group.',
@@ -83,7 +95,7 @@ export const webinarProject = {
     width: 1000,
     height: 899,
     caption:
-      'Part of the dashboard. It has filters for year, topic and province, plus a per-webinar table and a funnel from registration to CPD eligibility. Numbers are totals only, with no names of attendees.',
+      'Screenshot of part of the dashboard. It has filters for year, topic and province, plus a per-webinar table and a funnel from registration to CPD eligibility. Numbers are totals only, with no names of attendees.',
   },
   why:
     "CPD points depend on attending for long enough and completing the poll, so the registration to attendance to poll to CPD funnel shows the client where people drop off. The province chart also shows where RuDASA's webinar audience is concentrated.",

@@ -1,4 +1,5 @@
 import { mapProject as p } from '../data/content.js'
+import ReportEmbed from './ReportEmbed.jsx'
 
 export default function MapProject() {
   return (
@@ -29,6 +30,8 @@ export default function MapProject() {
           <p>{p.fix}</p>
         </div>
       </div>
+
+      <ReportEmbed embed={p.embed} />
 
       <h3>How the data flows</h3>
       <div className="pipeline" role="list">

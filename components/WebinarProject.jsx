@@ -1,4 +1,5 @@
 import { webinarProject as p } from '../data/content.js'
+import ReportEmbed from './ReportEmbed.jsx'
 
 export default function WebinarProject() {
   return (
@@ -27,6 +28,8 @@ export default function WebinarProject() {
           </div>
         ))}
       </div>
+
+      <ReportEmbed embed={p.embed} />
 
       <figure>
         <img
