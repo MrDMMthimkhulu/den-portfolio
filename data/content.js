@@ -22,6 +22,7 @@ export const nav = [
   { href: '#webinars', label: 'Webinar dashboard' },
   { href: '#more', label: 'Other work' },
   { href: '#skills', label: 'Skills' },
+  { href: '#certifications', label: 'Certificates' },
   { href: '#contact', label: 'Contact' },
 ]
 
@@ -151,7 +152,27 @@ export const skills = [
 ]
 
 export const skillsNote =
-  'Languages: English, Zulu, Siswati. Studying: Google Data Analytics Professional Certificate (2 of 8 courses done).'
+  'Languages: English, Zulu, Siswati.'
 
 export const contactNote =
   "I'm available for the Johannesburg placement and for remote coaching. A reference letter from RuDASA (October 2026) is available on request."
+
+export const certifications = {
+  title: 'Certifications',
+  intro:
+    'I am working through the Google Data Analytics Professional Certificate on Coursera. I have finished 2 of the 8 courses so far and I am still going.',
+  items: [
+    {
+      name: 'Foundations: Data, Data, Everywhere',
+      issuer: 'Google, offered through Coursera',
+      date: 'Completed 4 June 2026',
+      verify: 'https://coursera.org/verify/BVHEXU7VVEVQ',
+    },
+    {
+      name: 'Ask Questions to Make Data-Driven Decisions',
+      issuer: 'Google, offered through Coursera',
+      date: 'Completed 6 June 2026',
+      verify: 'https://coursera.org/verify/SFQJX88X8YFT',
+    },
+  ],
+}

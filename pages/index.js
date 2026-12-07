@@ -5,6 +5,7 @@ import MapProject from '../components/MapProject.jsx'
 import WebinarProject from '../components/WebinarProject.jsx'
 import OtherWork from '../components/OtherWork.jsx'
 import Skills from '../components/Skills.jsx'
+import Certifications from '../components/Certifications.jsx'
 import Contact from '../components/Contact.jsx'
 
 export default function Home() {
@@ -41,6 +42,7 @@ export default function Home() {
           <WebinarProject />
           <OtherWork />
           <Skills />
+          <Certifications />
           <Contact />
         </main>
         <footer>
