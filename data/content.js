@@ -5,7 +5,7 @@ export const profile = {
   eyebrow: 'Data analyst · Business analyst · Pretoria',
   headline: 'I find out why the data is wrong, then fix it where it starts.',
   intro:
-    "I'm a final-year Bachelor of Information Science student at the University of Pretoria. This year I worked with a real client, the Rural Doctors Association of South Africa (RuDASA), on their member map and their webinar analytics. Below is what the problem was, what I built and what came out of it.",
+    "I'm a final-year Bachelor of Information Science student at the University of Pretoria. This year I worked with a real client, the Rural Doctors Association of South Africa (RuDASA), on their member map and their webinar analytics. Each project below has its own page with the problem, what I built and the business value.",
   facts: [
     { bold: 'BIS', text: 'University of Pretoria, graduating May 2027' },
     { bold: '71 hours', text: 'of client work against 40 required' },
@@ -18,12 +18,10 @@ export const profile = {
 }
 
 export const nav = [
-  { href: '#map', label: 'Member map' },
-  { href: '#webinars', label: 'Webinar dashboard' },
-  { href: '#more', label: 'Other work' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#certifications', label: 'Certificates' },
-  { href: '#contact', label: 'Contact' },
+  { href: '/#projects', label: 'Projects' },
+  { href: '/#skills', label: 'Skills' },
+  { href: '/#certifications', label: 'Certificates' },
+  { href: '/#contact', label: 'Contact' },
 ]
 
 export const mapProject = {
@@ -131,11 +129,6 @@ export const webinarProject = {
 
 export const otherWork = [
   {
-    title: 'SafeHaven GBV support platform',
-    text: 'INL 370 capstone, team of five. I led data collection, data structure and analytics. Collected, cleaned and geocoded 127+ service locations across all 9 provinces, stored them in Supabase (PostgreSQL) for an interactive map, and built admin dashboards that show totals only to protect vulnerable users. Also built "Jennet", an AI support assistant on the Claude API that stays on topic, does not diagnose abuse and routes to SAPS, SADAG and Lifeline.',
-    link: { href: 'https://gbv-platform-one.vercel.app', label: 'Open SafeHaven' },
-  },
-  {
     title: 'INL 340 Memory Chest',
     text: 'Group project. Set up a SharePoint repository with a 15-field Dublin Core-style metadata scheme and neutral choice lists, so everyone describes items the same way.',
   },
@@ -174,5 +167,88 @@ export const certifications = {
       date: 'Completed 6 June 2026',
       verify: 'https://coursera.org/verify/SFQJX88X8YFT',
     },
+  ],
+}
+
+// Cards on the homepage. Each one links to /projects/<slug>.
+export const projects = [
+  {
+    slug: 'rudasa-member-map',
+    title: 'RuDASA member map',
+    role: 'Solo project',
+    client: 'Client: Rural Doctors Association of South Africa',
+    summary:
+      'A live map of where about 2,000 rural health members work, built on clean data that fixes itself at the source.',
+    value: 'RuDASA can see where its members are and plan where to grow.',
+    tags: ['Looker Studio', 'Google Sheets', 'Apps Script'],
+  },
+  {
+    slug: 'webinar-analytics-dashboard',
+    title: 'Webinar analytics dashboard',
+    role: 'Group project',
+    client: 'Client: Rural Doctors Association of South Africa',
+    summary:
+      'One dashboard for four years of Zoom webinar data: attendance, topics, provinces, professions and CPD points.',
+    value: 'One view across 32 webinars and 4,817 registrations.',
+    tags: ['Looker Studio', 'Zoom exports'],
+  },
+  {
+    slug: 'safehaven',
+    title: 'SafeHaven GBV support platform',
+    role: 'Capstone, team of five · Data lead',
+    client: 'University of Pretoria, INL 370',
+    summary:
+      'A free, multilingual GBV information platform: service map, AI assistant, learning hub and data dashboard. I led the data work.',
+    value: 'Puts scattered help in one place and shows where shelter coverage is thin.',
+    tags: ['Supabase', 'PostgreSQL', 'Claude API', 'Vercel'],
+  },
+]
+
+export const safehaven = {
+  id: 'safehaven',
+  eyebrow: 'Capstone project · INL 370, team of five · 2026',
+  title: 'SafeHaven: a GBV information and support platform',
+  tags: ['Next.js', 'Supabase', 'PostgreSQL', 'Claude API', 'Leaflet', 'Vercel'],
+  link: { href: 'https://gbv-platform-one.vercel.app', label: 'Open the live platform' },
+  intro: [
+    'SafeHaven is a free, multilingual web platform for women and girls affected by gender-based violence (GBV) in South Africa, and for the family, friends, teachers and community workers who want to help. It was our INL 370 capstone, built around UNESCO\'s Information for All Programme.',
+  ],
+  impact: {
+    problem:
+      'Support for GBV survivors exists in South Africa (shelters, hotlines, Thuthuzela Care Centres, protection orders), but the information is spread across dozens of disconnected government sites, static PDFs, NGO pages and word of mouth. The problem is not that help is missing. It is that people cannot quickly find it, trust it and act on it, often while in danger or under time pressure.',
+    solution:
+      'One platform that brings it together: a map of shelters and services, an AI assistant called Jennet, a Learning Hub with courses, quizzes and certificates, and a data dashboard. My part was all of the data work behind it: collecting, cleaning, geocoding and visualising the data.',
+    value: [
+      'Help is in one place instead of dozens of websites, which cuts the time, confusion and risk of finding it.',
+      '127+ service locations across all 9 provinces are on a searchable map, instead of static PDF lists.',
+      'The insights dashboard turns signup and coverage data into patterns such as shelter gaps by province, backed by SAPS and HSRC statistics. That is evidence for where support is missing.',
+      'It serves two audiences: people in crisis, and people building the understanding to support them.',
+      'Users are protected: a Quick Exit button, and admin dashboards that show totals only.',
+    ],
+  },
+  role: 'I was the Data Analysis, Collection, Cleaning and Visualisation Lead. I did all the data work behind the insights dashboard on my own, so one person handled collection, cleaning and visualisation from start to finish and the data stayed consistent. I also directed the data structure and analytics requirements for the team.',
+  did: [
+    'Collected, cleaned and geocoded 127+ service locations across all 9 provinces (shelters, care centres and legal aid), checked against primary sources.',
+    'Designed the data structure in Supabase (PostgreSQL) for the interactive map and the admin screen.',
+    'Built the insights dashboard that turns raw signup demographics and shelter data into patterns like provincial coverage gaps, using SAPS and HSRC statistics.',
+    'Built admin dashboards for signup demographics, completions, quiz averages and pass rates. They show totals only, to protect vulnerable users.',
+    'Worked with the team on Jennet, the AI assistant, which sticks to GBV topics, does not diagnose, and sends people to the right help (SAPS and the GBV Command Centre if someone is in danger, SADAG and Lifeline for self-harm).',
+    'Used Claude AI to help generate and debug code, then tested and verified the results myself, including API and deployment errors.',
+  ],
+  features: [
+    { title: 'Service map', text: 'A filterable map of shelters, Thuthuzela Care Centres and police family violence units, managed through an admin panel.' },
+    { title: 'Jennet, the AI assistant', text: 'Answers questions in plain language, scoped to GBV, with two levels of safety routing.' },
+    { title: 'Learning Hub', text: 'Short courses, quizzes and a myth versus fact game, with PDF certificates that can be verified.' },
+    { title: 'Our Data', text: 'Charts of sexual offences by province from SAPS, so gaps in coverage are visible.' },
+    { title: 'Built for safety', text: 'A Quick Exit button, mobile-friendly pages, and different wording for girls under 18 and women over 18.' },
+    { title: 'Built for South Africa', text: 'Set up to support all 11 official languages, with English and isiZulu first.' },
+  ],
+  built: [
+    'Next.js (pages router) for the site and server-side API routes',
+    'Supabase (PostgreSQL) with row level security so only admins can write data',
+    'Leaflet and OpenStreetMap for the map. We started with Looker Studio and moved so we could style it to match the site',
+    'Claude API for Jennet, called from a server-side route so the key never reaches the browser',
+    'pdf-lib for certificates, each with its own ID so it can be verified',
+    'next-i18next for translations, hosted on Vercel',
   ],
 }

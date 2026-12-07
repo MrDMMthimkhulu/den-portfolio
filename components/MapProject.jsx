@@ -6,7 +6,7 @@ export default function MapProject() {
   return (
     <section id={p.id}>
       <p className="eyebrow">{p.eyebrow}</p>
-      <h2>{p.title}</h2>
+      <h1>{p.title}</h1>
       <div className="meta">
         {p.tags.map((t) => (
           <span className="tag" key={t}>
